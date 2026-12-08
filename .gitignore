@@ -1,0 +1,22 @@
+# C / C++ compiled binaries & object files
+*.exe
+*.out
+*.o
+*.obj
+a.out
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+venv/
+env/
+.env
+
+# Large binary books / PDFs (hosted in Google Drive)
+*.pdf
+
+# OS & Editor files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
