@@ -42,6 +42,9 @@ All PDFs are hosted in Google Drive (**[Career_Exams_GATE_AI_ML_Library](https:/
 
 ---
 
+## 🗂️ Quick Revision & Trackers
+- **[C & Python Quick Revision Handbook (All Keywords, Basics & Examples)](00_Week0_Bootcamp/C_and_Python_Quick_Revision_Handbook.md)** — Compact cheat-sheet covering all **32 C keywords**, **35 Python keywords**, GATE traps, and side-by-side examples.
+
 ## 🗂️ Repository Structure
 
 ```
