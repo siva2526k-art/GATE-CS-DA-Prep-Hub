@@ -22,6 +22,29 @@
 
 ---
 
+## Week 1 Exact Study Mapping (YouTube Links + Downloaded Books)
+
+### 1. Verified YouTube Videos & Playlists (Week 1)
+1. **Big-O & Arrays Visual Intuition *(Watch First)*:**  
+   [freeCodeCamp — Data Structures and Algorithms in Python with Visualizations](https://www.youtube.com/watch?v=pkYVwSB8820) *(Watch Big-O + Arrays chapters first)*
+2. **Complexity, Search & Python Classes:**  
+   [freeCodeCamp / Jovian — DSA in Python](https://www.youtube.com/watch?v=am_hzAG0dWI)
+3. **Two Pointers & Sliding Window Coding Walkthroughs:**  
+   [NeetCode Playlists (`Two Pointers` & `Sliding Window`)](https://www.youtube.com/@NeetCode/playlists) + interactive map at [neetcode.io/roadmap](https://neetcode.io/roadmap)
+
+### 2. Exact Chapters / PDF Pages in Your Downloaded Books (Week 1)
+* **`02_DSA_Python_Open_Data_Structures_Pat_Morin.pdf`** *(Ch. 1 & Ch. 2)*:
+  * **Introduction, List Interface & Asymptotic Notation (Big-O):** `PDF p. 13–34` *(Big-O starts at `p. 24`, Complexity at `p. 31`)*
+  * **Array-Based Lists (Dynamic Array Resizing):** `PDF p. 43–50`
+* **`03_Python_Think_Python_2e_Allen_Downey.pdf`** *(Ch. 10)*:
+  * **Lists, Slices, Mutability & Methods:** `PDF p. 111–120` *(Comprehensions on `p. 206`)*
+* **`Python Pocket Reference - Mark Lutz.pdf` (5th Ed.)** *(Private Drive)*:
+  * **Lists & Comprehensions Quick Lookup:** Book `p. 46–52`
+* **Your `Reema Thareja (Python)` Hardcopy:** Lists & Strings chapter
+* **GATE PYQ Practice (`GATE_DA_2027_Complete.pdf`):** Start Python/Array-based algorithm tracing questions once Week 1 code runs cleanly.
+
+---
+
 ## Standard Python DSA Cheat-Sheet (Always Keep Handy)
 * **Stack:** `st = []` $\rightarrow$ `st.append(x)` and `st.pop()` *(both $O(1)$)*
 * **Queue / BFS:** `from collections import deque` $\rightarrow$ `q.append(x)` and `q.popleft()` *(both $O(1)$ — NEVER use `list.pop(0)`!)*
