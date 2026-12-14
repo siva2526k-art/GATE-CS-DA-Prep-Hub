@@ -1,57 +1,127 @@
-# Complete 10-Week DSA With Python Plan *(Zero C Boilerplate)*
+# Complete 10-Week DSA With Python Master Roadmap *(Topics + Verified YouTube Links + Book Chapters)*
 
-> **Goal:** Master **100% of Data Structures & Algorithms** using **Python alone** — covering **GATE DA (Python DSA + Algos)**, **GATE CS DSA Concepts**, and **MNC Coding Interviews**.  
-> **Daily Time:** 60–90 minutes/day (`Concept + Code Implementation + 2 Practice Problems`).
-
----
-
-## 10-Week Python DSA Roadmap
-
-| Week | Core Topic | Exact Sub-Topics to Cover | Must-Solve Coding Problems |
-| :--- | :--- | :--- | :--- |
-| **Week 1** *(Active)* | **Arrays, Big-O & Sliding Window** | Asymptotic notation ($O, \Omega, \Theta$), Python `list` vs `tuple` complexities, Two Pointers, Fixed/Variable Sliding Window, Prefix Sum | 1. Move Zeroes<br>2. Second Largest (1-pass)<br>3. Two Sum (Sorted)<br>4. Max Sum Subarray of size $K$ |
-| **Week 2** | **Hashing (`dict`/`set`) & Recursion** | Hash table internals ($O(1)$ avg), `Counter`, `defaultdict`, Recursion stack tracing, Memoization (`@lru_cache`) | 1. Two Sum (Unsorted)<br>2. Contains Duplicate<br>3. Group Anagrams<br>4. Longest Consecutive Sequence |
-| **Week 3** | **Searching & Sorting** | Linear & Binary Search (Lower/Upper bound, Binary Search on Answer), Bubble/Insertion/Selection, **Merge Sort**, **Quick Sort** (Partitioning & Complexity) | 1. Binary Search & First/Last Occurrence<br>2. Search in Rotated Sorted Array<br>3. Implement Merge Sort & Quick Sort |
-| **Week 4** | **Linked Lists (`Node` Class)** | Singly, Doubly & Circular Linked Lists, Pointer manipulation, Fast & Slow pointers (Floyd's Cycle Detection) | 1. Reverse Linked List (Iter + Rec)<br>2. Middle of Linked List<br>3. Detect Cycle<br>4. Merge Two Sorted Lists |
-| **Week 5** | **Stacks & Queues (`deque`)** | LIFO/FIFO, Circular Queue, `collections.deque` ($O(1)$ ends), Monotonic Stack, **Infix-to-Postfix & Postfix Evaluation** *(GATE classic)* | 1. Valid Parentheses<br>2. Min Stack<br>3. Next Greater Element<br>4. Infix-to-Postfix & Postfix Eval |
-| **Week 6** | **Binary Trees & Traversals** | Tree properties (height, leaf/internal rules), DFS (**Preorder, Inorder, Postorder** recursive & iterative), BFS (**Level-Order** via `deque`), Tree reconstruction | 1. Max Depth of Binary Tree<br>2. Level Order Traversal<br>3. Invert Binary Tree<br>4. Lowest Common Ancestor (LCA) |
-| **Week 7** | **BST & Balanced Tree Concepts** | BST Search, Insert, **Delete (0/1/2 children)**, Inorder sorted property, **AVL Rotations (LL, RR, LR, RL)** & **B/B+ Tree concepts** *(for GATE)* | 1. Insert & Delete in BST<br>2. Validate BST<br>3. Kth Smallest Element in BST<br>4. Sorted Array to Height-Balanced BST |
-| **Week 8** | **Heaps (`heapq`) & Priority Queues** | Min/Max Heap index math (`2i+1`, `2i+2`), Custom `MinHeap`, **`build_heap` ($O(n)$)**, Heap Sort, Top-K patterns (`heapq`) | 1. Implement MinHeap from scratch<br>2. Kth Largest Element<br>3. Top K Frequent Elements<br>4. Merge K Sorted Lists |
-| **Week 9** | **Graphs & Shortest Paths** | Adjacency List (`defaultdict(list)`), BFS, DFS, Cycle Detection, Topological Sort (Kahn's), **Dijkstra (`heapq`)**, Bellman-Ford, Kruskal/Prim MST + Disjoint Set (Union-Find) | 1. Number of Islands<br>2. Course Schedule (Cycle/Topo)<br>3. Network Delay Time (Dijkstra)<br>4. Connected Components (Union-Find) |
-| **Week 10** | **Greedy & Dynamic Programming** | Greedy (Activity Selection, Fractional Knapsack, Huffman basics), 1D/2D DP (Top-Down Memo vs Bottom-Up Tabulation), **0/1 Knapsack**, **LCS**, Matrix Chain concept | 1. Climbing Stairs & House Robber<br>2. Coin Change<br>3. Longest Increasing Subsequence<br>4. 0/1 Knapsack & LCS |
+> **Goal:** Master **100% of Data Structures & Algorithms** using **Python alone** — covering **GATE DA (Python DSA + Algorithms)**, **GATE CS DSA concepts**, and **MNC coding interviews**.  
+> **Every YouTube video link below is live-verified.**
 
 ---
 
-## Week 1 Exact Study Mapping (YouTube Links + Downloaded Books)
-
-### 1. Verified YouTube Videos & Playlists (Week 1)
-1. **Big-O Notation Visual Intro *(Watch First — Short & Crisp)*:**  
-   [NeetCode — Big-O Notation - For Coding Interviews](https://www.youtube.com/watch?v=BgLTDT03QtU)
-2. **Python Arrays / Dynamic Lists *(Short Tutorial + Exercises)*:**  
-   [codebasics — Arrays - Data Structures & Algorithms Tutorials in Python #3](https://www.youtube.com/watch?v=gDqQf4Ekr2A)
-3. **Full Beginner Python DSA Course *(Reference Lecture)*:**  
-   [freeCodeCamp.org — Data Structures and Algorithms in Python - Full Course for Beginners](https://www.youtube.com/watch?v=pkYVOmU3MgA) | [Jovian Intro Lecture](https://www.youtube.com/watch?v=am_hzAG0dWI)
-4. **Two Pointers & Sliding Window Coding Walkthroughs:**  
-   [NeetCode Playlists (`Two Pointers` & `Sliding Window`)](https://www.youtube.com/@NeetCode/playlists) + interactive map at [neetcode.io/roadmap](https://neetcode.io/roadmap)
-
-### 2. Exact Chapters / PDF Pages in Your Downloaded Books (Week 1)
-* **`02_DSA_Python_Open_Data_Structures_Pat_Morin.pdf`** *(Ch. 1 & Ch. 2)*:
-  * **Introduction, List Interface & Asymptotic Notation (Big-O):** `PDF p. 13–34` *(Big-O starts at `p. 24`, Complexity at `p. 31`)*
-  * **Array-Based Lists (Dynamic Array Resizing):** `PDF p. 43–50`
-* **`03_Python_Think_Python_2e_Allen_Downey.pdf`** *(Ch. 10)*:
-  * **Lists, Slices, Mutability & Methods:** `PDF p. 111–120` *(Comprehensions on `p. 206`)*
-* **`Python Pocket Reference - Mark Lutz.pdf` (5th Ed.)** *(Private Drive)*:
-  * **Lists & Comprehensions Quick Lookup:** Book `p. 46–52`
-* **Your `Reema Thareja (Python)` Hardcopy:** Lists & Strings chapter
-* **GATE PYQ Practice (`GATE_DA_2027_Complete.pdf`):** Start Python/Array-based algorithm tracing questions once Week 1 code runs cleanly.
+## Master YouTube Playlists (All 10 Weeks)
+1. **[codebasics — Data Structures And Algorithms In Python (Full Playlist)](https://www.youtube.com/playlist?list=PLeo1K3hjS3uu_n_a__MI_KktGTLYopZ12):** Covers Big-O, Arrays, Linked Lists, Hash Tables, Stacks, Queues, Trees, BST, Graphs, Binary Search, Sorting (Bubble, Quick, Insertion, Merge, Shell, Selection), and Recursion with Python exercises.
+2. **[freeCodeCamp.org — Data Structures and Algorithms in Python (Full Course)](https://www.youtube.com/watch?v=pkYVOmU3MgA):** Covers 4 major modules:
+   - *Lesson 1:* Binary Search, Complexity & Big-O, Linked Lists in Python
+   - *Lesson 2:* Binary Trees, Traversals, Binary Search Trees (BST), Balanced Trees
+   - *Lesson 3:* Sorting Algorithms & Divide-and-Conquer (Bubble, Insertion, Merge Sort, Quicksort)
+   - *Lesson 4:* Recursion, Memoization, Subsequence (LCS) & Knapsack Dynamic Programming
+3. **[NeetCode Topic Playlists](https://www.youtube.com/@NeetCode/playlists)** + **[NeetCode Roadmap](https://neetcode.io/roadmap):** Pattern-by-pattern LeetCode problem walkthroughs in Python.
 
 ---
 
-## Standard Python DSA Cheat-Sheet (Always Keep Handy)
-* **Stack:** `st = []` $\rightarrow$ `st.append(x)` and `st.pop()` *(both $O(1)$)*
-* **Queue / BFS:** `from collections import deque` $\rightarrow$ `q.append(x)` and `q.popleft()` *(both $O(1)$ — NEVER use `list.pop(0)`!)*
-* **Hash Map / Frequency:** `from collections import defaultdict, Counter` *($O(1)$ avg lookup)*
-* **Priority Queue (Heap):** `import heapq` *(Min-heap by default; store `-x` for Max-heap)*
+## Week-by-Week Topics, YouTube Videos & Reference Book Pages
+
+### Week 1: Big-O Complexity, Python Lists & Arrays *(Active)*
+- **Topics You Cover:** Asymptotic notation ($O, \Omega, \Theta$), Python `list` vs `tuple` complexities, Two Pointers, Fixed/Variable Sliding Window, Prefix Sum.
+- **Must-Solve Problems:** Move Zeroes, Second Largest (1-pass), Two Sum (Sorted), Max Sum Subarray of size $K$.
+- **Verified YouTube Videos:**
+  - [NeetCode — Big-O Notation - For Coding Interviews](https://www.youtube.com/watch?v=BgLTDT03QtU) *(covers $O(1), O(\log n), O(n), O(n \log n), O(n^2)$)*
+  - [codebasics — Arrays in Python #3](https://www.youtube.com/watch?v=gDqQf4Ekr2A) *(dynamic arrays, memory & Big-O)*
+- **Book Pages:** `Open Data Structures` (`PDF p. 13–34`, `p. 43–50`) | `Think Python 2e` (`PDF p. 111–120`) | `Python Pocket Ref` (Book `p. 46–52`).
+
+---
+
+### Week 2: Hashing (`dict` / `set`) & Recursion
+- **Topics You Cover:** Hash tables, Collision handling concepts (Chaining vs Linear Probing), Python `dict`/`set` ($O(1)$ lookup), `Counter`, `defaultdict`, Recursion base cases & call-stack tracing, `@lru_cache` memoization.
+- **Must-Solve Problems:** Two Sum (Unsorted), Contains Duplicate, Group Anagrams, Longest Consecutive Sequence.
+- **Verified YouTube Videos:**
+  - [codebasics — Hash Table in Python #5](https://www.youtube.com/watch?v=ea8BRGxGmlA) *(how hash functions & dictionaries work)*
+  - [NeetCode — Two Sum - HashMap - Python](https://www.youtube.com/watch?v=KLlXCFG5TnA)
+- **Book Pages:** `Open Data Structures` (`Ch. 5 Hash Tables`, `PDF p. 119–138`) | `Python Pocket Ref` (`Dictionaries` p. 53–56, `Sets` p. 63–64).
+
+---
+
+### Week 3: Searching & Sorting Algorithms
+- **Topics You Cover:** Linear & Binary Search (iterative, recursive, lower/upper bound, Binary Search on Answer), Bubble/Insertion/Selection Sort, **Merge Sort** (Divide & Conquer), **Quick Sort** (Partitioning, best/avg/worst case).
+- **Must-Solve Problems:** Binary Search, First & Last Occurrence, Search in Rotated Sorted Array, Merge Sort & Quick Sort from scratch.
+- **Verified YouTube Videos:**
+  - [NeetCode — Binary Search - Leetcode 704 - Python](https://www.youtube.com/watch?v=s4DPM8ct1pI)
+  - [freeCodeCamp Python DSA — Lesson 1 (Binary Search) & Lesson 3 (Merge/Quick Sort)](https://www.youtube.com/watch?v=pkYVOmU3MgA)
+- **Book Pages:** `Open Data Structures` (`Ch. 11 Sorting Algorithms` — Merge Sort & Quicksort).
+
+---
+
+### Week 4: Linked Lists (`Node` Class)
+- **Topics You Cover:** Singly, Doubly, and Circular Linked Lists, Insertion/Deletion pointer updates, Fast & Slow Pointers (Floyd's Cycle Detection).
+- **Must-Solve Problems:** Reverse Linked List (Iterative & Recursive), Middle of Linked List, Detect Cycle, Merge Two Sorted Lists, Remove Nth Node From End.
+- **Verified YouTube Videos:**
+  - [codebasics — Linked List in Python #4](https://www.youtube.com/watch?v=qp8u-frRAnU)
+  - [NeetCode — Reverse Linked List - Python](https://www.youtube.com/watch?v=G0_I-ZF0S38)
+- **Book Pages:** `Open Data Structures` (`Ch. 3 Linked Lists: SLList & DLList`, `PDF p. 73–80`).
+
+---
+
+### Week 5: Stacks & Queues (`collections.deque`)
+- **Topics You Cover:** LIFO/FIFO principles, Circular Queue wrap-around, `collections.deque` ($O(1)$ ends), Monotonic Stack, **Infix-to-Postfix & Postfix Evaluation** *(classic GATE question)*.
+- **Must-Solve Problems:** Valid Parentheses, Min Stack, Next Greater Element, Infix-to-Postfix Converter & Evaluator.
+- **Verified YouTube Videos:**
+  - [codebasics — Queue in Python #8](https://www.youtube.com/watch?v=rUUrmGKYwHw)
+  - [codebasics Playlist — Stack #7](https://www.youtube.com/playlist?list=PLeo1K3hjS3uu_n_a__MI_KktGTLYopZ12)
+- **Book Pages:** `Open Data Structures` (`ArrayStack` / `ArrayQueue` / `ArrayDeque`, `PDF p. 44–56`).
+
+---
+
+### Week 6: Binary Trees & Traversals
+- **Topics You Cover:** Tree properties (height, leaf vs degree-2 nodes), DFS (**Preorder, Inorder, Postorder** recursive & iterative), BFS (**Level-Order** via `deque`), Reconstructing tree from traversals.
+- **Must-Solve Problems:** Max Depth of Binary Tree, Level Order Traversal, Invert Binary Tree, Diameter of Binary Tree, Lowest Common Ancestor (LCA).
+- **Verified YouTube Videos:**
+  - [NeetCode — Invert Binary Tree - DFS - Leetcode 226](https://www.youtube.com/watch?v=OnSn2XEQ4MY)
+  - [freeCodeCamp Python DSA — Lesson 2 (Binary Trees & Traversals)](https://www.youtube.com/watch?v=pkYVOmU3MgA)
+- **Book Pages:** `Open Data Structures` (`Ch. 6 Binary Trees`).
+
+---
+
+### Week 7: Binary Search Trees (BST) & Balanced Trees
+- **Topics You Cover:** BST Search, Insert, **Delete (0, 1, 2 children cases)**, Inorder sorted property, **AVL Rotations (LL, RR, LR, RL)** & **B/B+ Tree concepts** *(for GATE)*.
+- **Must-Solve Problems:** Insert/Delete in BST, Validate BST, Kth Smallest Element in BST, Sorted Array to Height-Balanced BST.
+- **Verified YouTube Videos:**
+  - [codebasics — Binary Tree / BST #10](https://www.youtube.com/watch?v=lFq5mYUWEBk)
+  - [freeCodeCamp Python DSA — Lesson 2 (BST & Balanced Trees)](https://www.youtube.com/watch?v=pkYVOmU3MgA)
+- **Book Pages:** `Open Data Structures` (`Ch. 6.2 BinarySearchTree`, `Ch. 7 Random Binary Search Trees`, `Ch. 8 Scapegoat` / `Ch. 9 Red-Black` balance concepts).
+
+---
+
+### Week 8: Heaps (`heapq`) & Priority Queues
+- **Topics You Cover:** Min-Heap & Max-Heap array indexing (`2i+1`, `2i+2`), Custom `MinHeap` class, **`build_heap` ($O(n)$ complexity proof)**, Heap Sort, Python `heapq` Top-K patterns.
+- **Must-Solve Problems:** Build MinHeap from scratch, Kth Largest Element, Top K Frequent Elements, Merge K Sorted Lists.
+- **Verified YouTube Videos:**
+  - [Abdul Bari — Heap, Heap Sort, Heapify, Priority Queues](https://www.youtube.com/watch?v=HqPJF2L5h9U) *(Gold standard explanation of Heapify & Heap Sort)*
+- **Book Pages:** `Open Data Structures` (`Ch. 10 Heaps: BinaryHeap`).
+
+---
+
+### Week 9: Graphs, Topological Sort, Shortest Paths & MST
+- **Topics You Cover:** Adjacency List (`defaultdict(list)`), Adjacency Matrix, BFS (unweighted shortest path), DFS, Cycle Detection (Directed vs Undirected), Topological Sort (Kahn's BFS), **Dijkstra (`heapq`)**, Bellman-Ford, Prim's & Kruskal's MST + Disjoint Set (Union-Find).
+- **Must-Solve Problems:** Number of Islands, Course Schedule (Topo/Cycle), Network Delay Time (Dijkstra), Connected Components.
+- **Verified YouTube Videos:**
+  - [NeetCode — Course Schedule - Graph Adjacency List - Leetcode 207](https://www.youtube.com/watch?v=EgI5nU9etnU)
+  - [codebasics Playlist — Graph Introduction](https://www.youtube.com/playlist?list=PLeo1K3hjS3uu_n_a__MI_KktGTLYopZ12)
+- **Book Pages:** `Open Data Structures` (`Ch. 12 Graphs: AdjacencyLists, BFS, DFS`, `PDF p. 256+`).
+
+---
+
+### Week 10: Greedy Algorithms & Dynamic Programming (DP)
+- **Topics You Cover:** Greedy algorithms (Activity Selection, Fractional Knapsack, Huffman basics), 1D & 2D DP (Top-Down Memoization vs Bottom-Up Tabulation), **0/1 Knapsack**, **Longest Common Subsequence (LCS)**, Matrix Chain Multiplication concept.
+- **Must-Solve Problems:** Climbing Stairs, House Robber, Coin Change, Longest Increasing Subsequence (LIS), 0/1 Knapsack & LCS.
+- **Verified YouTube Videos:**
+  - [NeetCode — House Robber - Dynamic Programming - Python](https://www.youtube.com/watch?v=73r3KWiEvyk)
+  - [freeCodeCamp Python DSA — Lesson 4 (Recursion, Subsequence & Knapsack DP)](https://www.youtube.com/watch?v=pkYVOmU3MgA)
+- **GATE PYQ Check:** Solve remaining Algorithm & Python DSA questions inside `GATE_DA_2027_Complete.pdf` & `GATE_CS_2027_Vol2_CoreCS_Part1.pdf`.
+
+---
+
+## Standard Python DSA Cheat-Sheet
+* **Stack:** `st = []` $\rightarrow$ `st.append(x)` / `st.pop()` ($O(1)$)
+* **Queue / BFS:** `from collections import deque` $\rightarrow$ `q.append(x)` / `q.popleft()` ($O(1)$ — never `list.pop(0)`)
+* **Hash Map:** `from collections import defaultdict, Counter` ($O(1)$ avg)
+* **Priority Queue:** `import heapq` *(Min-heap; push `-x` for Max-heap)*
 
 ---
 
