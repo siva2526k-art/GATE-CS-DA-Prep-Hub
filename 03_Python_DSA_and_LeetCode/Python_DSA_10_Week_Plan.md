@@ -25,11 +25,13 @@
 ## Week 1 Exact Study Mapping (YouTube Links + Downloaded Books)
 
 ### 1. Verified YouTube Videos & Playlists (Week 1)
-1. **Big-O & Arrays Visual Intuition *(Watch First)*:**  
-   [freeCodeCamp — Data Structures and Algorithms in Python with Visualizations](https://www.youtube.com/watch?v=pkYVwSB8820) *(Watch Big-O + Arrays chapters first)*
-2. **Complexity, Search & Python Classes:**  
-   [freeCodeCamp / Jovian — DSA in Python](https://www.youtube.com/watch?v=am_hzAG0dWI)
-3. **Two Pointers & Sliding Window Coding Walkthroughs:**  
+1. **Big-O Notation Visual Intro *(Watch First — Short & Crisp)*:**  
+   [NeetCode — Big-O Notation - For Coding Interviews](https://www.youtube.com/watch?v=BgLTDT03QtU)
+2. **Python Arrays / Dynamic Lists *(Short Tutorial + Exercises)*:**  
+   [codebasics — Arrays - Data Structures & Algorithms Tutorials in Python #3](https://www.youtube.com/watch?v=gDqQf4Ekr2A)
+3. **Full Beginner Python DSA Course *(Reference Lecture)*:**  
+   [freeCodeCamp.org — Data Structures and Algorithms in Python - Full Course for Beginners](https://www.youtube.com/watch?v=pkYVOmU3MgA) | [Jovian Intro Lecture](https://www.youtube.com/watch?v=am_hzAG0dWI)
+4. **Two Pointers & Sliding Window Coding Walkthroughs:**  
    [NeetCode Playlists (`Two Pointers` & `Sliding Window`)](https://www.youtube.com/@NeetCode/playlists) + interactive map at [neetcode.io/roadmap](https://neetcode.io/roadmap)
 
 ### 2. Exact Chapters / PDF Pages in Your Downloaded Books (Week 1)
