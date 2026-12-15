@@ -19,6 +19,7 @@
 ## Week-by-Week Topics, YouTube Videos & Reference Book Pages
 
 ### Week 1: Big-O Complexity, Python Lists & Arrays *(Active)*
+- **Dedicated Syllabus Index Page:** **[Week_01_DSA_Syllabus_Index.md](Week_01_DSA_Syllabus_Index.md)** *(Day 1–7 checklist, exact book pages & live-verified YouTube links)*
 - **Topics You Cover:** Asymptotic notation ($O, \Omega, \Theta$), Python `list` vs `tuple` complexities, Two Pointers, Fixed/Variable Sliding Window, Prefix Sum.
 - **Must-Solve Problems:** Move Zeroes, Second Largest (1-pass), Two Sum (Sorted), Max Sum Subarray of size $K$.
 - **Verified YouTube Videos:**

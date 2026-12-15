@@ -43,6 +43,7 @@ All PDFs are hosted in Google Drive (**[Career_Exams_GATE_AI_ML_Library](https:/
 ---
 
 ## 🗂️ Quick Revision & Trackers
+- **[Week 1 DSA Syllabus Index (Topics, Verified YouTube Links & Checklist)](03_Python_DSA_and_LeetCode/Week_01_DSA_Syllabus_Index.md)** — Active Week 1 page.
 - **[10-Week Complete DSA With Python Plan](03_Python_DSA_and_LeetCode/Python_DSA_10_Week_Plan.md)** — Active pure-Python DSA curriculum (Arrays $\rightarrow$ Trees/Heaps $\rightarrow$ Graphs/DP).
 - **[C & Python Quick Revision Handbook (All Keywords, Basics & Examples)](00_Week0_Bootcamp/C_and_Python_Quick_Revision_Handbook.md)** — Compact cheat-sheet covering all **32 C keywords**, **35 Python keywords**, GATE traps, and side-by-side examples.
 
